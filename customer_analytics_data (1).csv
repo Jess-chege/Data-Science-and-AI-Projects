@@ -1,0 +1,501 @@
+Customer_ID,Age,Gender,Region,Annual_Income,Spending_Score,Purchase_Frequency,Avg_Order_Value,Website_Visits_Per_Month,Loyalty_Years,Preferred_Category,Payment_Method,Customer_Feedback
+CID_0362,48,Female,West,49169.61,53,9,490.64,21,5.3,Beauty,Debit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0074,24,Female,West,38391.13,28,1,500.0,3,0.4,Beauty,Credit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0375,40,Male,East,54070.29,40,5,500.0,13,6.8,Fashion,Credit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0156,34,Male,North,26635.63,53,8,259.4,17,2.7,Fashion,Debit Card,Prices are fair for the quality provided. Standard market rates overall.
+CID_0105,21,Female,East,34863.45,14,1,500.0,2,1.1,Fashion,Digital Wallet,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0395,51,Female,South,54272.26,66,9,499.05,28,4.7,Electronics,Debit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0378,53,Male,North,36366.92,31,2,500.0,1,10.6,Fashion,Debit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0125,18,Female,North,36754.83,50,5,500.0,6,0.5,Electronics,Debit Card,Very user-friendly website. Easy to navigate and find products I want.
+CID_0069,19,Female,North,40699.35,71,8,428.81,17,0.3,Books,Credit Card,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0451,60,Male,North,50201.58,59,4,500.0,13,4.4,Books,Credit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0010,28,Female,North,38926.84,49,5,500.0,9,0.6,Sports,Debit Card,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0195,27,Male,North,37758.83,22,6,500.0,13,2.4,Fashion,Digital Wallet,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0407,67,Female,East,55196.12,67,7,500.0,13,10.6,Home & Kitchen,Cash on Delivery,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0085,28,Female,West,35747.38,44,2,500.0,1,3.0,Electronics,Credit Card,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0372,39,Male,North,34664.11,20,1,500.0,4,3.3,Home & Kitchen,Credit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0389,47,Female,West,43510.09,72,9,419.19,21,11.6,Electronics,Debit Card,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0496,67,Male,East,63378.06,31,4,500.0,6,7.5,Electronics,Debit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0031,18,Female,North,35923.4,53,6,481.78,17,0.2,Books,Digital Wallet,Customer service was unhelpful and rude when I called about my order.
+CID_0317,52,Female,East,49055.43,78,10,398.09,27,4.0,Home & Kitchen,Debit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0409,57,Female,North,57019.76,55,3,500.0,10,6.1,Beauty,Credit Card,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0491,67,Female,North,50219.08,62,6,500.0,11,14.2,Home & Kitchen,Debit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0492,69,Male,East,55373.37,51,3,500.0,5,6.2,Fashion,Cash on Delivery,Prices have increased significantly without any improvement in quality or service.
+CID_0281,52,Female,North,38764.89,46,2,500.0,9,9.6,Home & Kitchen,Cash on Delivery,Great service and products. Very satisfied with my experience overall.
+CID_0357,49,Male,North,32625.14,45,3,500.0,4,4.4,Electronics,Credit Card,Return process is complicated and takes too long to get a refund.
+CID_0077,21,Male,East,28069.06,51,9,230.1,21,1.3,Books,Debit Card,The website is functional but the design could use some modernization.
+CID_0462,64,Female,West,43578.61,63,8,439.97,18,2.3,Home & Kitchen,Digital Wallet,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0498,49,Male,East,53369.47,36,6,500.0,22,7.1,Electronics,Credit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0212,35,Male,South,40842.05,65,5,500.0,16,7.1,Home & Kitchen,Credit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0102,19,Female,North,41310.05,77,8,415.59,22,0.2,Home & Kitchen,Credit Card,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0335,39,Male,East,43940.33,48,5,500.0,12,5.0,Sports,Debit Card,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0476,64,Male,North,44064.96,41,3,500.0,9,13.4,Electronics,Digital Wallet,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0337,54,Female,West,50525.71,31,7,500.0,21,1.4,Books,Cash on Delivery,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0441,48,Female,North,44995.39,54,5,500.0,11,3.9,Fashion,Debit Card,Customer service is available but response times could be improved significantly.
+CID_0174,34,Female,South,33328.07,34,1,500.0,1,1.9,Fashion,Credit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0003,19,Female,West,39118.55,41,4,500.0,11,0.4,Home & Kitchen,Digital Wallet,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0334,53,Female,West,58775.2,52,7,500.0,18,10.9,Home & Kitchen,Credit Card,Shipping costs are too high for the product quality being offered.
+CID_0410,48,Female,North,57047.39,69,6,500.0,15,5.2,Home & Kitchen,Debit Card,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0071,22,Male,West,34394.7,54,3,500.0,11,1.2,Fashion,Debit Card,Great service and products. Very satisfied with my experience overall.
+CID_0210,29,Female,South,48936.93,33,6,500.0,13,5.4,Fashion,Digital Wallet,The packaging was damaged and the product inside was broken upon arrival.
+CID_0064,26,Female,South,37907.95,54,4,500.0,12,3.4,Fashion,Credit Card,Product range is decent but could include more variety in some categories.
+CID_0385,45,Male,East,50033.68,41,6,500.0,15,3.1,Sports,Credit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0094,24,Male,South,23236.82,15,1,500.0,1,0.2,Sports,Digital Wallet,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0486,61,Male,West,56307.71,35,2,500.0,4,7.5,Fashion,Debit Card,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0186,34,Male,South,53531.57,58,7,500.0,22,0.2,Electronics,Debit Card,Shipping costs are too high for the product quality being offered.
+CID_0034,23,Female,West,43044.92,38,2,500.0,6,0.9,Fashion,Cash on Delivery,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0078,18,Male,North,37926.55,23,2,500.0,8,0.3,Beauty,Credit Card,Return process is complicated and takes too long to get a refund.
+CID_0001,26,Female,North,28790.31,32,4,500.0,11,3.3,Beauty,Digital Wallet,Return process is complicated and takes too long to get a refund.
+CID_0012,20,Female,South,30418.93,32,2,500.0,9,0.3,Sports,Cash on Delivery,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0416,45,Male,West,55479.11,71,6,500.0,10,4.8,Sports,Cash on Delivery,Very user-friendly website. Easy to navigate and find products I want.
+CID_0023,24,Male,North,19112.63,13,1,500.0,1,2.2,Books,Credit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0073,24,Male,West,26552.07,40,1,500.0,3,0.6,Books,Digital Wallet,Very user-friendly website. Easy to navigate and find products I want.
+CID_0183,38,Female,South,47222.15,39,4,500.0,11,1.1,Sports,Digital Wallet,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0132,44,Male,East,46548.56,63,9,439.63,27,3.4,Sports,Credit Card,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0411,57,Female,East,57772.95,78,7,500.0,20,1.7,Home & Kitchen,Debit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0194,25,Male,North,29374.06,31,1,500.0,1,1.6,Fashion,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0056,27,Male,South,37576.44,19,4,500.0,12,1.5,Beauty,Digital Wallet,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0149,32,Male,South,31879.84,40,5,500.0,13,6.5,Fashion,Credit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0019,25,Male,East,40165.81,56,5,500.0,17,2.6,Books,Cash on Delivery,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0205,36,Female,North,52699.82,72,7,500.0,14,8.9,Sports,Debit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0079,26,Male,West,43509.95,46,4,500.0,17,3.0,Electronics,Credit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0495,63,Female,East,53491.97,71,6,500.0,13,12.2,Home & Kitchen,Debit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0263,44,Male,West,55922.39,32,4,500.0,5,11.2,Home & Kitchen,Cash on Delivery,Customer service was unhelpful and rude when I called about my order.
+CID_0324,40,Male,East,43396.41,30,4,500.0,9,2.9,Home & Kitchen,Credit Card,Misleading product descriptions on the website. Items look different in person.
+CID_0484,66,Female,East,58767.5,65,5,500.0,5,8.5,Electronics,Credit Card,Shipping costs are too high for the product quality being offered.
+CID_0080,20,Male,East,30746.66,10,1,500.0,1,0.4,Fashion,Credit Card,Shipping costs are too high for the product quality being offered.
+CID_0040,25,Male,East,34869.33,57,2,500.0,4,1.9,Home & Kitchen,Cash on Delivery,Consistently impressed with the product range and quality available here.
+CID_0452,65,Male,North,40244.2,73,6,500.0,15,6.5,Electronics,Digital Wallet,Great service and products. Very satisfied with my experience overall.
+CID_0047,18,Male,North,41005.45,44,5,500.0,16,0.3,Electronics,Digital Wallet,Customer service is available but response times could be improved significantly.
+CID_0239,41,Male,North,55376.69,79,9,500.0,26,7.6,Electronics,Credit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0392,36,Female,North,54374.75,66,6,500.0,13,3.1,Electronics,Cash on Delivery,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0353,37,Male,East,40954.1,72,9,400.14,16,3.5,Electronics,Credit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0342,36,Female,East,39169.08,14,2,500.0,6,8.7,Home & Kitchen,Digital Wallet,Received wrong items twice this month. Inventory management needs improvement.
+CID_0278,52,Male,West,42168.03,36,4,500.0,12,3.7,Home & Kitchen,Digital Wallet,Customer service was unhelpful and rude when I called about my order.
+CID_0291,39,Female,East,46863.77,77,9,415.36,25,5.6,Beauty,Credit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0318,38,Female,East,37591.33,37,2,500.0,9,6.4,Fashion,Cash on Delivery,Average shopping experience. Nothing particularly good or bad to report.
+CID_0305,39,Female,North,37183.69,26,1,500.0,5,5.7,Fashion,Debit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0269,26,Male,North,48987.26,49,4,500.0,7,2.1,Electronics,Credit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0070,25,Female,North,28616.97,45,4,500.0,17,1.7,Electronics,Debit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0456,53,Male,North,45254.4,36,4,500.0,5,8.9,Sports,Debit Card,Overall a satisfactory experience but there is room for improvement everywhere.
+CID_0466,65,Male,South,55318.74,43,1,500.0,1,12.6,Electronics,Cash on Delivery,Delivery time is acceptable but could be faster compared to competitors.
+CID_0155,42,Male,North,37697.24,25,3,500.0,8,0.9,Home & Kitchen,Debit Card,Shipping costs are too high for the product quality being offered.
+CID_0083,27,Male,East,48239.57,58,2,500.0,7,3.0,Electronics,Debit Card,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0478,48,Male,South,52340.74,50,2,500.0,6,0.9,Electronics,Credit Card,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0173,41,Male,West,41849.11,31,5,500.0,13,9.0,Electronics,Digital Wallet,Prices have increased significantly without any improvement in quality or service.
+CID_0322,44,Male,West,57298.17,60,1,500.0,1,9.7,Fashion,Credit Card,Consistently impressed with the product range and quality available here.
+CID_0091,29,Male,North,43401.89,46,6,500.0,13,1.4,Beauty,Digital Wallet,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0181,31,Female,South,52383.65,32,3,500.0,1,2.6,Beauty,Digital Wallet,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0415,59,Female,East,45091.2,68,7,500.0,22,5.8,Books,Debit Card,Great service and products. Very satisfied with my experience overall.
+CID_0313,50,Male,North,35209.18,24,4,500.0,12,12.6,Electronics,Digital Wallet,Shipping costs are too high for the product quality being offered.
+CID_0279,50,Female,South,46276.85,32,3,500.0,7,7.8,Beauty,Digital Wallet,Customer service was unhelpful and rude when I called about my order.
+CID_0382,41,Male,West,31913.66,34,6,446.09,15,7.8,Home & Kitchen,Credit Card,Account security concerns after receiving suspicious emails from the platform.
+CID_0473,47,Male,South,49157.37,77,8,500.0,21,9.5,Sports,Digital Wallet,Very user-friendly website. Easy to navigate and find products I want.
+CID_0363,36,Female,East,57187.55,62,4,500.0,7,2.3,Books,Credit Card,Misleading product descriptions on the website. Items look different in person.
+CID_0325,48,Female,West,59307.3,61,5,500.0,15,2.1,Home & Kitchen,Debit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0432,50,Male,South,44313.07,49,2,500.0,6,1.1,Books,Digital Wallet,Product range is decent but could include more variety in some categories.
+CID_0348,54,Male,North,62472.02,48,3,500.0,8,3.1,Electronics,Digital Wallet,Love the personalized recommendations. They always suggest products I actually want.
+CID_0087,20,Female,North,23820.55,54,5,379.68,15,1.0,Sports,Cash on Delivery,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0076,18,Female,West,32346.39,17,2,500.0,9,0.3,Fashion,Credit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0439,56,Male,East,62730.21,43,2,500.0,7,5.3,Fashion,Digital Wallet,Very user-friendly website. Easy to navigate and find products I want.
+CID_0016,25,Male,North,42217.83,38,5,500.0,12,2.2,Electronics,Credit Card,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0250,39,Male,East,42898.26,39,7,498.62,10,8.8,Electronics,Credit Card,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0434,54,Male,South,53471.08,59,7,500.0,15,0.8,Electronics,Debit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0020,25,Male,North,38414.73,32,1,500.0,3,0.8,Home & Kitchen,Digital Wallet,Account security concerns after receiving suspicious emails from the platform.
+CID_0323,44,Female,East,32312.23,40,3,500.0,3,8.2,Fashion,Debit Card,Great service and products. Very satisfied with my experience overall.
+CID_0333,54,Male,South,51170.1,65,6,500.0,12,9.6,Beauty,Cash on Delivery,Prices are fair for the quality provided. Standard market rates overall.
+CID_0057,28,Male,East,31596.86,40,4,500.0,10,3.6,Electronics,Debit Card,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0302,52,Female,West,48803.66,65,7,500.0,22,5.6,Fashion,Debit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0230,38,Female,East,33094.46,45,7,404.34,8,9.8,Fashion,Digital Wallet,Customer service is available but response times could be improved significantly.
+CID_0332,43,Male,West,32401.95,17,1,500.0,6,5.7,Sports,Digital Wallet,Account security concerns after receiving suspicious emails from the platform.
+CID_0133,42,Female,South,54148.39,76,9,499.72,20,7.1,Sports,Digital Wallet,The quality of products is consistently good. Highly recommend this store.
+CID_0138,34,Male,North,50721.26,61,7,500.0,14,7.5,Electronics,Debit Card,Great service and products. Very satisfied with my experience overall.
+CID_0424,67,Female,West,73202.8,81,6,500.0,10,0.1,Books,Cash on Delivery,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0336,36,Female,West,36459.46,42,5,500.0,10,3.0,Home & Kitchen,Debit Card,Shipping costs are too high for the product quality being offered.
+CID_0026,18,Male,East,39049.41,51,5,500.0,10,0.4,Beauty,Digital Wallet,Very user-friendly website. Easy to navigate and find products I want.
+CID_0465,63,Female,East,54443.78,49,2,500.0,4,0.5,Books,Credit Card,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0282,37,Male,East,44402.1,45,2,500.0,4,9.1,Electronics,Digital Wallet,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0248,39,Female,West,42473.48,46,5,500.0,6,7.0,Home & Kitchen,Digital Wallet,Overall a satisfactory experience but there is room for improvement everywhere.
+CID_0238,28,Female,North,43048.65,32,4,500.0,7,2.8,Home & Kitchen,Digital Wallet,Shipping costs are too high for the product quality being offered.
+CID_0118,19,Male,East,44073.84,47,2,500.0,4,0.2,Sports,Debit Card,Return process is complicated and takes too long to get a refund.
+CID_0043,27,Female,West,45310.91,59,5,500.0,13,3.8,Electronics,Digital Wallet,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0221,39,Female,East,53413.0,66,4,500.0,6,9.3,Electronics,Debit Card,Great service and products. Very satisfied with my experience overall.
+CID_0177,36,Female,South,46709.36,60,5,500.0,10,6.7,Home & Kitchen,Credit Card,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0321,42,Female,North,46447.04,34,1,500.0,4,7.7,Books,Credit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0154,30,Male,North,43509.31,44,5,500.0,12,2.9,Sports,Digital Wallet,Great service and products. Very satisfied with my experience overall.
+CID_0232,33,Male,West,45238.75,36,2,500.0,6,6.9,Fashion,Debit Card,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0228,35,Female,West,53914.23,43,5,500.0,16,4.7,Fashion,Cash on Delivery,Product range is decent but could include more variety in some categories.
+CID_0418,67,Male,North,50525.44,35,1,500.0,6,13.2,Sports,Debit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0204,33,Female,South,29739.26,30,1,500.0,1,6.9,Sports,Digital Wallet,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0127,41,Male,North,45456.97,55,5,500.0,10,8.5,Beauty,Digital Wallet,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0330,45,Female,North,44469.64,67,8,430.25,16,2.7,Home & Kitchen,Credit Card,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0032,23,Female,North,32509.27,33,1,500.0,1,1.5,Fashion,Cash on Delivery,Shipping costs are too high for the product quality being offered.
+CID_0114,22,Female,North,41567.3,55,5,500.0,12,0.7,Fashion,Debit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0471,60,Female,East,48032.1,73,6,500.0,15,1.7,Fashion,Credit Card,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0272,31,Female,South,33365.81,38,7,422.61,14,1.6,Home & Kitchen,Credit Card,Product range is decent but could include more variety in some categories.
+CID_0141,43,Male,West,50694.56,33,2,500.0,8,9.9,Electronics,Debit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0058,20,Male,West,28642.36,20,1,500.0,2,0.6,Books,Debit Card,Shipping costs are too high for the product quality being offered.
+CID_0193,29,Female,North,45292.27,40,5,500.0,13,0.7,Electronics,Cash on Delivery,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0025,19,Male,East,36743.58,42,4,500.0,14,0.1,Home & Kitchen,Debit Card,Very user-friendly website. Easy to navigate and find products I want.
+CID_0018,27,Male,South,26363.94,21,3,500.0,8,3.5,Books,Digital Wallet,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0266,40,Female,East,41821.04,70,5,500.0,9,9.3,Electronics,Digital Wallet,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0067,29,Female,South,36807.6,56,3,500.0,13,2.7,Beauty,Credit Card,Average shopping experience. Nothing particularly good or bad to report.
+CID_0209,28,Female,North,45308.66,56,2,500.0,7,4.6,Electronics,Credit Card,Customer service is available but response times could be improved significantly.
+CID_0480,62,Male,East,61819.41,38,2,500.0,8,2.1,Electronics,Cash on Delivery,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0095,22,Female,West,36155.69,48,4,500.0,7,0.4,Electronics,Credit Card,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0254,31,Female,South,38052.79,30,3,500.0,10,6.0,Sports,Digital Wallet,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0267,28,Female,North,42727.18,61,6,500.0,19,2.3,Electronics,Credit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0024,21,Male,North,39480.9,34,5,500.0,17,1.4,Home & Kitchen,Debit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0223,40,Female,South,42310.65,51,6,500.0,15,6.9,Home & Kitchen,Credit Card,Average shopping experience. Nothing particularly good or bad to report.
+CID_0262,34,Male,North,35919.89,15,6,500.0,16,2.7,Sports,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0427,56,Female,North,51015.7,62,10,398.26,25,10.0,Fashion,Debit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0006,23,Male,East,41544.39,32,1,500.0,1,0.7,Books,Debit Card,Return process is complicated and takes too long to get a refund.
+CID_0117,27,Female,West,33107.95,10,1,500.0,1,0.7,Home & Kitchen,Credit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0046,23,Male,North,34850.8,31,1,500.0,9,1.8,Fashion,Debit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0017,28,Male,West,57903.11,52,7,500.0,19,4.6,Beauty,Digital Wallet,Delivery time is acceptable but could be faster compared to competitors.
+CID_0463,60,Male,East,49774.49,77,7,500.0,13,14.3,Beauty,Debit Card,Very user-friendly website. Easy to navigate and find products I want.
+CID_0358,47,Female,North,42972.17,72,11,289.48,30,7.2,Fashion,Cash on Delivery,The quality of products is consistently good. Highly recommend this store.
+CID_0004,28,Male,North,49441.91,68,7,500.0,16,1.6,Home & Kitchen,Debit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0219,35,Female,North,56893.39,79,6,500.0,13,5.5,Electronics,Debit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0406,64,Female,West,56783.91,32,1,500.0,1,7.7,Electronics,Credit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0061,24,Female,East,38655.34,50,4,500.0,16,0.3,Books,Credit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0111,27,Male,West,42396.64,72,5,500.0,14,2.9,Books,Debit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0319,42,Female,East,46065.51,30,2,500.0,11,8.1,Home & Kitchen,Digital Wallet,Misleading product descriptions on the website. Items look different in person.
+CID_0429,50,Female,North,62363.34,45,4,500.0,10,9.4,Electronics,Digital Wallet,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0030,18,Female,South,35166.44,52,4,500.0,12,0.2,Beauty,Debit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0438,62,Female,North,50718.43,67,5,500.0,12,8.6,Home & Kitchen,Debit Card,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0472,59,Female,West,60172.27,59,6,500.0,16,8.3,Fashion,Digital Wallet,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0027,26,Male,East,42253.48,41,1,500.0,2,1.3,Books,Credit Card,Product range is decent but could include more variety in some categories.
+CID_0008,18,Female,East,45362.77,53,3,500.0,7,0.2,Home & Kitchen,Credit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0454,65,Female,North,43485.3,71,6,500.0,16,14.3,Fashion,Cash on Delivery,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0109,18,Male,West,24021.0,39,3,500.0,1,0.1,Beauty,Digital Wallet,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0038,23,Female,North,42904.63,31,5,500.0,14,1.2,Fashion,Credit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0158,31,Male,South,33512.47,42,4,500.0,9,1.4,Books,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0490,67,Male,East,50925.96,63,5,500.0,12,11.0,Home & Kitchen,Credit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0119,27,Male,West,50002.22,70,11,353.32,30,2.0,Fashion,Credit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0115,22,Female,West,23410.34,55,2,500.0,1,1.1,Electronics,Cash on Delivery,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0176,34,Female,South,51720.31,60,8,500.0,21,6.9,Fashion,Credit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0374,36,Male,South,38425.05,30,1,500.0,1,5.6,Electronics,Cash on Delivery,Prices have increased significantly without any improvement in quality or service.
+CID_0182,29,Female,North,29987.21,55,7,337.05,19,1.3,Sports,Cash on Delivery,Love shopping here! Always find what I need at reasonable prices.
+CID_0145,28,Male,North,34683.73,51,4,500.0,9,3.2,Electronics,Cash on Delivery,Prices have increased significantly without any improvement in quality or service.
+CID_0370,45,Male,South,58831.92,37,6,500.0,14,4.7,Home & Kitchen,Credit Card,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0391,36,Female,South,42998.6,46,3,500.0,7,7.1,Sports,Digital Wallet,Consistently impressed with the product range and quality available here.
+CID_0196,31,Female,East,29219.43,19,1,500.0,7,3.9,Home & Kitchen,Credit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0405,64,Male,East,62054.78,70,5,500.0,12,10.4,Beauty,Cash on Delivery,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0276,47,Female,East,51639.59,58,9,496.45,22,1.0,Home & Kitchen,Cash on Delivery,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0455,57,Female,North,64125.27,40,6,500.0,11,14.5,Electronics,Cash on Delivery,Great service and products. Very satisfied with my experience overall.
+CID_0142,41,Female,North,48103.44,61,6,500.0,16,5.0,Beauty,Cash on Delivery,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0366,41,Female,North,55546.71,64,8,500.0,14,9.7,Home & Kitchen,Debit Card,The website is functional but the design could use some modernization.
+CID_0068,20,Male,East,31837.96,43,5,500.0,15,0.1,Books,Cash on Delivery,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0211,31,Male,West,40435.81,30,2,500.0,1,0.8,Books,Cash on Delivery,Account security concerns after receiving suspicious emails from the platform.
+CID_0169,32,Male,South,40346.98,53,4,500.0,8,0.8,Sports,Debit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0494,68,Male,East,72580.93,52,3,500.0,8,12.8,Fashion,Credit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0376,50,Male,East,40336.06,64,6,500.0,17,8.2,Home & Kitchen,Cash on Delivery,The packaging was damaged and the product inside was broken upon arrival.
+CID_0401,57,Male,North,49248.87,71,10,395.54,21,8.6,Fashion,Digital Wallet,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0273,33,Female,North,59592.83,75,9,500.0,24,2.0,Home & Kitchen,Cash on Delivery,Great service and products. Very satisfied with my experience overall.
+CID_0110,26,Female,West,34095.32,54,5,500.0,12,1.6,Electronics,Credit Card,Overall a satisfactory experience but there is room for improvement everywhere.
+CID_0249,27,Male,South,36533.83,36,1,500.0,1,3.9,Electronics,Digital Wallet,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0146,42,Male,South,40728.64,76,7,486.15,17,1.2,Electronics,Credit Card,Consistently impressed with the product range and quality available here.
+CID_0093,26,Male,East,30866.46,39,1,500.0,1,0.3,Home & Kitchen,Debit Card,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0153,26,Male,North,35587.58,11,4,500.0,15,1.6,Fashion,Debit Card,Return process is complicated and takes too long to get a refund.
+CID_0368,47,Male,East,44925.97,33,1,500.0,1,13.2,Home & Kitchen,Credit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0468,50,Female,North,54663.25,44,5,500.0,5,11.5,Home & Kitchen,Digital Wallet,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0084,28,Male,South,43262.03,69,10,396.65,24,0.3,Beauty,Credit Card,Very user-friendly website. Easy to navigate and find products I want.
+CID_0246,26,Female,East,34717.07,55,5,500.0,10,0.4,Home & Kitchen,Credit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0166,37,Female,West,43057.85,37,7,500.0,15,8.0,Fashion,Cash on Delivery,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0164,33,Female,South,36901.27,27,3,500.0,7,2.1,Fashion,Digital Wallet,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0200,40,Female,North,47888.29,39,5,500.0,7,10.0,Home & Kitchen,Credit Card,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0229,25,Female,North,37739.6,47,3,500.0,8,3.3,Sports,Cash on Delivery,Overall a satisfactory experience but there is room for improvement everywhere.
+CID_0075,24,Female,South,34348.84,16,2,500.0,7,1.3,Books,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0479,57,Male,East,54822.41,76,9,500.0,25,0.5,Fashion,Credit Card,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0359,53,Male,South,53622.84,53,5,500.0,15,7.3,Fashion,Digital Wallet,Prices are fair for the quality provided. Standard market rates overall.
+CID_0251,33,Male,East,45549.48,78,8,465.44,17,5.4,Electronics,Credit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0120,22,Male,West,37426.55,48,5,500.0,17,0.3,Electronics,Cash on Delivery,Delivery time is acceptable but could be faster compared to competitors.
+CID_0311,35,Female,East,49497.6,54,8,500.0,20,3.3,Beauty,Cash on Delivery,Prices have increased significantly without any improvement in quality or service.
+CID_0300,36,Female,South,38784.03,25,2,500.0,8,8.2,Electronics,Digital Wallet,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0256,32,Male,North,37010.05,18,3,500.0,1,0.1,Beauty,Credit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0355,52,Female,West,55855.03,65,7,500.0,18,7.7,Sports,Debit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0400,42,Male,North,50056.58,78,11,376.4,28,7.5,Home & Kitchen,Digital Wallet,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0226,28,Female,West,33847.98,20,2,500.0,2,3.6,Electronics,Digital Wallet,Prices have increased significantly without any improvement in quality or service.
+CID_0354,45,Female,West,48084.14,67,6,500.0,16,3.8,Home & Kitchen,Cash on Delivery,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0235,31,Male,West,32622.4,16,4,500.0,10,4.7,Fashion,Cash on Delivery,Prices have increased significantly without any improvement in quality or service.
+CID_0383,48,Female,West,51261.91,47,4,500.0,6,8.4,Electronics,Cash on Delivery,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0275,33,Female,East,58949.74,40,4,500.0,14,2.1,Home & Kitchen,Digital Wallet,Consistently impressed with the product range and quality available here.
+CID_0037,28,Female,North,30998.15,33,5,496.73,16,0.8,Electronics,Debit Card,Account security concerns after receiving suspicious emails from the platform.
+CID_0197,28,Male,South,40555.34,71,4,500.0,8,0.3,Sports,Debit Card,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0140,41,Female,East,44526.55,47,4,500.0,12,7.2,Fashion,Debit Card,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0365,41,Female,South,41746.81,50,3,500.0,10,5.7,Fashion,Digital Wallet,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0245,36,Female,West,34782.55,40,3,500.0,2,4.3,Home & Kitchen,Debit Card,Delivery time is acceptable but could be faster compared to competitors.
+CID_0440,64,Female,North,71764.4,60,3,500.0,10,7.6,Electronics,Digital Wallet,The website is functional but the design could use some modernization.
+CID_0287,45,Female,North,48624.95,40,2,500.0,6,0.5,Sports,Cash on Delivery,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0060,24,Male,North,34249.37,58,7,429.64,20,2.7,Books,Digital Wallet,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0112,23,Female,North,33430.75,32,7,448.16,22,2.3,Electronics,Credit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0090,21,Female,West,47690.67,64,10,386.24,27,0.7,Electronics,Debit Card,The website is functional but the design could use some modernization.
+CID_0437,64,Male,North,51938.47,40,3,500.0,7,13.3,Sports,Credit Card,Average shopping experience. Nothing particularly good or bad to report.
+CID_0007,19,Male,North,39180.69,56,2,500.0,3,0.3,Electronics,Digital Wallet,Delivery time is acceptable but could be faster compared to competitors.
+CID_0361,43,Male,West,63348.68,73,6,500.0,21,2.3,Electronics,Credit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0347,36,Male,South,35192.11,59,6,491.45,10,7.5,Fashion,Digital Wallet,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0339,36,Female,East,27007.88,48,4,500.0,6,2.6,Home & Kitchen,Debit Card,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0159,30,Female,North,42480.81,70,8,459.32,21,3.7,Electronics,Debit Card,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0151,42,Male,West,45254.96,33,2,500.0,7,9.8,Sports,Credit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0178,39,Male,East,50171.22,70,7,500.0,18,3.5,Fashion,Credit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0394,38,Male,West,42294.93,42,2,500.0,5,2.1,Electronics,Digital Wallet,Account security concerns after receiving suspicious emails from the platform.
+CID_0185,41,Male,East,49458.72,53,5,500.0,13,3.5,Books,Debit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0450,63,Female,East,48344.21,74,8,493.8,17,13.0,Home & Kitchen,Debit Card,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0011,18,Male,West,34062.74,50,6,491.0,20,0.4,Electronics,Credit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0381,52,Female,North,40216.86,37,1,500.0,4,3.2,Electronics,Debit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0104,28,Female,South,40478.18,63,5,500.0,8,2.4,Electronics,Credit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0082,18,Female,West,28365.64,51,7,334.12,16,0.3,Books,Digital Wallet,Great service and products. Very satisfied with my experience overall.
+CID_0039,21,Female,South,32355.78,59,8,347.98,22,1.4,Electronics,Credit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0315,36,Male,East,43927.33,59,5,500.0,9,1.7,Electronics,Digital Wallet,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0168,36,Female,North,41414.16,48,7,490.1,11,2.5,Electronics,Digital Wallet,Love shopping here! Always find what I need at reasonable prices.
+CID_0470,57,Male,South,63323.58,38,3,500.0,1,4.9,Fashion,Debit Card,Delivery time is acceptable but could be faster compared to competitors.
+CID_0297,52,Male,East,59619.95,43,4,500.0,6,14.8,Books,Debit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0475,66,Male,North,55305.99,65,5,500.0,12,7.3,Fashion,Credit Card,Very user-friendly website. Easy to navigate and find products I want.
+CID_0199,38,Male,South,44500.9,70,2,500.0,1,7.3,Electronics,Credit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0298,53,Male,South,63391.19,39,4,500.0,6,7.5,Fashion,Digital Wallet,Product range is decent but could include more variety in some categories.
+CID_0417,61,Female,West,44803.43,66,4,500.0,11,8.2,Beauty,Cash on Delivery,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0147,40,Male,South,41158.22,74,4,500.0,5,3.6,Beauty,Debit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0393,41,Female,West,33953.52,42,5,500.0,12,7.4,Electronics,Cash on Delivery,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0148,33,Female,South,43712.17,46,4,500.0,11,3.9,Fashion,Cash on Delivery,Prices have increased significantly without any improvement in quality or service.
+CID_0448,64,Male,South,57101.94,38,4,500.0,7,0.9,Electronics,Digital Wallet,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0288,38,Male,North,57672.85,53,5,500.0,15,6.3,Sports,Cash on Delivery,Product quality has declined recently. Not happy with my last few purchases.
+CID_0124,25,Female,South,28187.34,14,1,500.0,1,1.1,Fashion,Credit Card,Return process is complicated and takes too long to get a refund.
+CID_0369,38,Female,West,38059.04,27,3,500.0,3,3.9,Home & Kitchen,Credit Card,Account security concerns after receiving suspicious emails from the platform.
+CID_0097,21,Male,South,37165.99,13,1,500.0,1,0.9,Fashion,Debit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0144,32,Female,South,29692.86,28,1,500.0,1,1.9,Beauty,Digital Wallet,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0240,36,Female,East,51618.47,65,7,500.0,17,2.6,Sports,Credit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0443,55,Male,North,47917.65,61,7,500.0,21,9.4,Fashion,Credit Card,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0098,28,Male,South,43448.02,74,4,500.0,9,3.5,Fashion,Credit Card,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0408,49,Male,East,44284.44,39,4,500.0,12,2.2,Fashion,Digital Wallet,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0123,25,Female,West,36777.38,26,5,500.0,13,2.9,Books,Debit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0184,37,Female,West,52004.89,75,5,500.0,13,6.9,Electronics,Credit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0203,33,Male,East,57220.64,42,3,500.0,9,5.5,Books,Cash on Delivery,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0247,29,Female,East,50353.68,53,2,500.0,2,5.5,Fashion,Digital Wallet,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0306,35,Male,North,43265.94,78,6,500.0,13,7.7,Fashion,Digital Wallet,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0299,40,Female,South,51796.84,37,3,500.0,7,3.5,Electronics,Credit Card,Out of stock on popular items too often. Need better inventory planning.
+CID_0352,41,Female,South,32150.38,52,6,442.16,13,8.4,Books,Cash on Delivery,Average shopping experience. Nothing particularly good or bad to report.
+CID_0387,52,Male,East,51075.44,63,8,500.0,20,0.6,Home & Kitchen,Debit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0396,47,Male,North,51434.63,72,6,500.0,12,9.3,Electronics,Debit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0285,42,Female,East,35425.74,24,2,500.0,5,2.5,Fashion,Cash on Delivery,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0126,26,Male,North,38488.65,43,3,500.0,9,3.4,Home & Kitchen,Credit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0303,44,Female,South,34033.18,36,1,500.0,3,0.2,Home & Kitchen,Credit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0224,37,Female,South,36641.03,33,3,500.0,2,7.2,Electronics,Digital Wallet,Account security concerns after receiving suspicious emails from the platform.
+CID_0419,45,Male,North,35729.9,26,1,500.0,1,11.4,Sports,Credit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0220,38,Female,East,34390.24,54,3,500.0,11,5.8,Home & Kitchen,Debit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0130,31,Female,West,30565.54,47,5,483.67,8,5.0,Electronics,Digital Wallet,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0421,53,Female,South,48645.53,51,2,500.0,9,9.5,Electronics,Debit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0290,41,Male,East,51077.83,38,2,500.0,3,4.1,Electronics,Debit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0445,67,Female,West,61611.34,35,3,500.0,4,5.9,Books,Cash on Delivery,Great service and products. Very satisfied with my experience overall.
+CID_0377,51,Male,West,57920.27,76,7,500.0,23,13.6,Electronics,Debit Card,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0292,54,Male,East,47789.88,58,4,500.0,12,12.9,Fashion,Credit Card,Misleading product descriptions on the website. Items look different in person.
+CID_0356,43,Male,West,33495.81,56,9,297.74,27,1.5,Sports,Digital Wallet,Prices have increased significantly without any improvement in quality or service.
+CID_0295,45,Male,North,45150.91,46,4,500.0,13,0.3,Sports,Credit Card,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0397,48,Male,North,48023.8,52,6,500.0,17,9.4,Home & Kitchen,Credit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0341,51,Male,East,37118.1,25,2,500.0,8,13.9,Books,Debit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0113,18,Male,South,40571.52,62,5,500.0,13,0.2,Home & Kitchen,Digital Wallet,Love shopping here! Always find what I need at reasonable prices.
+CID_0180,26,Female,North,53006.93,73,8,500.0,21,1.9,Sports,Credit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0308,52,Male,East,51987.47,35,3,500.0,14,10.9,Electronics,Digital Wallet,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0433,65,Female,West,60165.19,49,3,500.0,12,2.3,Fashion,Cash on Delivery,Prices are fair for the quality provided. Standard market rates overall.
+CID_0488,46,Female,North,45310.31,75,6,500.0,15,9.2,Beauty,Credit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0482,68,Female,South,66275.26,61,9,500.0,22,8.6,Electronics,Digital Wallet,Great service and products. Very satisfied with my experience overall.
+CID_0423,67,Female,West,57002.51,77,10,483.01,21,1.5,Electronics,Credit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0234,27,Female,South,35868.05,27,3,500.0,10,1.3,Fashion,Debit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0312,51,Male,South,57280.8,49,6,500.0,19,11.8,Beauty,Credit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0165,28,Female,East,35901.24,49,4,500.0,12,4.3,Fashion,Digital Wallet,Very user-friendly website. Easy to navigate and find products I want.
+CID_0137,31,Female,West,40646.47,69,8,412.73,19,4.8,Fashion,Debit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0198,31,Female,West,33469.16,59,7,410.34,16,0.8,Books,Credit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0259,34,Female,South,37166.52,45,6,500.0,17,4.5,Sports,Digital Wallet,Average shopping experience. Nothing particularly good or bad to report.
+CID_0233,41,Female,West,47562.17,58,6,500.0,16,3.4,Electronics,Debit Card,Account security concerns after receiving suspicious emails from the platform.
+CID_0116,18,Female,North,23345.95,46,5,398.4,12,0.2,Electronics,Debit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0121,19,Male,East,30122.03,22,4,500.0,6,0.2,Beauty,Cash on Delivery,Return process is complicated and takes too long to get a refund.
+CID_0350,40,Male,South,19925.83,27,1,500.0,1,8.8,Fashion,Cash on Delivery,The packaging was damaged and the product inside was broken upon arrival.
+CID_0225,26,Female,East,40364.84,53,7,461.82,15,3.0,Books,Debit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0403,52,Female,West,67612.2,40,6,500.0,13,4.0,Beauty,Cash on Delivery,Shipping costs are too high for the product quality being offered.
+CID_0398,42,Male,North,50019.93,77,10,403.93,23,7.5,Sports,Debit Card,Great service and products. Very satisfied with my experience overall.
+CID_0128,25,Male,West,40036.53,51,5,500.0,9,1.2,Home & Kitchen,Digital Wallet,Shipping costs are too high for the product quality being offered.
+CID_0286,42,Male,North,53284.92,79,7,500.0,16,10.9,Fashion,Digital Wallet,Love shopping here! Always find what I need at reasonable prices.
+CID_0412,68,Female,West,64859.6,66,6,500.0,19,13.3,Electronics,Cash on Delivery,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0108,26,Female,East,35443.98,17,1,500.0,3,1.2,Home & Kitchen,Credit Card,Out of stock on popular items too often. Need better inventory planning.
+CID_0371,43,Female,West,48338.98,75,10,393.73,23,1.7,Sports,Cash on Delivery,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0326,39,Female,North,36043.71,29,3,500.0,6,9.9,Home & Kitchen,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0134,25,Female,South,39816.1,58,1,500.0,1,1.2,Fashion,Credit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0453,59,Male,East,62479.84,71,8,500.0,17,12.5,Beauty,Cash on Delivery,The quality of products is consistently good. Highly recommend this store.
+CID_0045,26,Male,North,42129.49,44,8,470.66,26,0.4,Beauty,Cash on Delivery,Delivery time is acceptable but could be faster compared to competitors.
+CID_0461,54,Male,North,54461.34,61,6,500.0,10,5.7,Sports,Digital Wallet,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0066,19,Male,South,37274.55,53,5,500.0,7,0.4,Books,Credit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0284,37,Male,North,51812.92,65,8,500.0,18,0.7,Sports,Debit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0086,25,Female,South,40325.71,61,4,500.0,14,1.2,Electronics,Credit Card,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0243,32,Male,West,31738.85,31,2,500.0,5,5.3,Sports,Debit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0187,28,Male,West,38218.2,10,1,500.0,6,3.5,Sports,Debit Card,Shipping costs are too high for the product quality being offered.
+CID_0384,48,Male,West,40774.17,64,10,330.76,25,12.8,Home & Kitchen,Credit Card,Great service and products. Very satisfied with my experience overall.
+CID_0160,40,Male,South,30918.52,18,1,500.0,3,5.6,Home & Kitchen,Credit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0013,19,Female,West,38826.13,30,3,500.0,2,0.4,Fashion,Digital Wallet,Customer service was unhelpful and rude when I called about my order.
+CID_0036,27,Female,West,42234.5,45,2,500.0,3,3.1,Fashion,Digital Wallet,The quality of products is consistently good. Highly recommend this store.
+CID_0029,24,Male,East,38969.48,37,3,500.0,5,0.5,Books,Debit Card,The website is functional but the design could use some modernization.
+CID_0171,31,Male,West,45459.0,51,6,500.0,14,6.4,Fashion,Debit Card,Shipping costs are too high for the product quality being offered.
+CID_0143,34,Female,North,38476.09,56,5,500.0,8,3.9,Electronics,Debit Card,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0399,40,Female,North,41813.89,42,1,500.0,1,3.1,Sports,Digital Wallet,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0343,53,Male,East,52054.41,39,5,500.0,11,5.9,Home & Kitchen,Debit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0222,29,Male,East,35804.49,25,1,500.0,1,1.5,Home & Kitchen,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0096,29,Male,West,33034.35,57,9,315.49,19,3.4,Books,Cash on Delivery,The website is functional but the design could use some modernization.
+CID_0052,29,Female,West,25791.95,16,3,500.0,9,3.8,Fashion,Digital Wallet,Prices have increased significantly without any improvement in quality or service.
+CID_0241,28,Male,West,35426.15,59,9,327.75,16,1.5,Sports,Digital Wallet,Very user-friendly website. Easy to navigate and find products I want.
+CID_0485,47,Female,West,59621.05,60,4,500.0,10,2.0,Home & Kitchen,Debit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0379,43,Male,West,42062.42,39,1,500.0,1,2.2,Electronics,Credit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0179,38,Male,West,50244.53,50,2,500.0,1,5.9,Sports,Debit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0042,21,Male,West,33940.4,59,5,500.0,14,1.0,Books,Digital Wallet,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0499,64,Male,North,56407.72,69,7,500.0,14,14.1,Fashion,Credit Card,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0422,63,Female,South,44188.85,79,9,406.9,21,9.1,Sports,Credit Card,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0207,33,Female,South,45381.16,73,10,352.98,27,0.7,Electronics,Credit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0283,36,Female,South,38736.18,18,1,500.0,2,4.0,Electronics,Digital Wallet,Out of stock on popular items too often. Need better inventory planning.
+CID_0255,27,Female,North,47894.53,76,4,500.0,9,1.1,Beauty,Debit Card,Consistently impressed with the product range and quality available here.
+CID_0413,64,Male,North,45429.21,77,9,420.75,19,1.0,Electronics,Credit Card,Consistently impressed with the product range and quality available here.
+CID_0005,22,Male,East,41627.26,54,5,500.0,15,1.7,Fashion,Credit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0257,36,Male,West,32475.88,27,2,500.0,5,7.9,Books,Digital Wallet,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0449,66,Female,East,57987.83,72,6,500.0,19,14.5,Home & Kitchen,Credit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0101,29,Female,West,26127.31,28,1,500.0,1,0.7,Electronics,Debit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0227,36,Male,North,43580.18,31,2,500.0,1,2.4,Home & Kitchen,Cash on Delivery,Product quality has declined recently. Not happy with my last few purchases.
+CID_0430,53,Male,West,44437.98,46,3,500.0,6,6.3,Fashion,Cash on Delivery,The packaging was damaged and the product inside was broken upon arrival.
+CID_0214,37,Male,South,48104.42,75,6,500.0,16,6.8,Beauty,Digital Wallet,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0172,37,Male,West,26098.83,31,3,500.0,8,5.4,Fashion,Digital Wallet,Account security concerns after receiving suspicious emails from the platform.
+CID_0099,20,Male,East,27441.31,34,3,500.0,8,0.2,Electronics,Credit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0293,39,Female,East,45431.33,69,2,500.0,5,0.6,Fashion,Cash on Delivery,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0216,33,Female,North,38762.05,26,5,500.0,5,1.5,Home & Kitchen,Digital Wallet,Return process is complicated and takes too long to get a refund.
+CID_0062,19,Female,North,32357.77,22,3,500.0,7,0.3,Electronics,Debit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0048,24,Female,West,37250.23,35,4,500.0,9,2.9,Beauty,Debit Card,Consistently impressed with the product range and quality available here.
+CID_0033,25,Male,North,16971.0,10,2,500.0,6,0.2,Sports,Cash on Delivery,Misleading product descriptions on the website. Items look different in person.
+CID_0268,39,Male,North,28600.28,30,3,500.0,9,6.3,Home & Kitchen,Debit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0328,35,Male,North,49072.01,34,4,500.0,6,4.9,Home & Kitchen,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0201,28,Male,North,43053.94,74,7,500.0,10,2.6,Home & Kitchen,Cash on Delivery,Love shopping here! Always find what I need at reasonable prices.
+CID_0447,60,Female,North,57324.13,53,7,500.0,13,6.2,Beauty,Digital Wallet,Product range is decent but could include more variety in some categories.
+CID_0028,29,Female,West,28301.59,11,1,500.0,1,0.2,Fashion,Credit Card,Misleading product descriptions on the website. Items look different in person.
+CID_0425,53,Female,South,45176.02,54,6,500.0,10,12.8,Fashion,Cash on Delivery,Great service and products. Very satisfied with my experience overall.
+CID_0231,32,Male,North,41027.58,42,1,500.0,1,5.0,Home & Kitchen,Debit Card,Consistently impressed with the product range and quality available here.
+CID_0261,26,Male,South,31730.58,34,4,500.0,9,0.8,Home & Kitchen,Credit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0289,45,Female,South,46794.88,63,4,500.0,7,0.1,Beauty,Digital Wallet,The quality of products is consistently good. Highly recommend this store.
+CID_0163,39,Male,West,41315.48,36,3,500.0,5,0.8,Beauty,Credit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0426,47,Male,South,29277.32,18,4,500.0,7,3.0,Sports,Cash on Delivery,Shipping costs are too high for the product quality being offered.
+CID_0139,42,Male,East,52155.31,79,5,500.0,8,5.1,Electronics,Digital Wallet,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0063,19,Male,North,22533.38,22,4,500.0,16,0.5,Fashion,Credit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0136,39,Male,North,36664.88,24,2,500.0,1,8.5,Electronics,Cash on Delivery,Customer service was unhelpful and rude when I called about my order.
+CID_0129,29,Male,West,44589.74,49,4,500.0,12,2.1,Sports,Debit Card,The website is functional but the design could use some modernization.
+CID_0477,66,Male,North,67675.51,47,3,500.0,6,7.9,Beauty,Debit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0009,23,Male,South,24327.34,15,1,500.0,4,2.1,Electronics,Debit Card,Account security concerns after receiving suspicious emails from the platform.
+CID_0327,45,Female,West,35080.54,10,3,500.0,8,2.8,Sports,Credit Card,Misleading product descriptions on the website. Items look different in person.
+CID_0464,47,Female,North,50800.14,73,4,500.0,11,9.6,Beauty,Cash on Delivery,Very user-friendly website. Easy to navigate and find products I want.
+CID_0065,24,Female,East,38459.2,59,6,500.0,14,2.0,Home & Kitchen,Debit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0301,47,Female,South,53191.2,32,2,500.0,1,5.3,Electronics,Credit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0015,22,Female,South,30862.03,25,1,500.0,1,1.6,Sports,Debit Card,Misleading product descriptions on the website. Items look different in person.
+CID_0157,44,Male,North,50251.93,70,7,500.0,21,1.9,Beauty,Debit Card,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0041,29,Female,South,54536.12,53,4,500.0,15,4.9,Fashion,Debit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0380,38,Male,North,35240.09,25,1,500.0,4,2.6,Books,Digital Wallet,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0469,45,Female,East,54005.57,68,4,500.0,8,6.6,Fashion,Credit Card,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0404,58,Male,East,47511.63,59,6,500.0,15,11.5,Sports,Cash on Delivery,The website is functional but the design could use some modernization.
+CID_0217,32,Male,North,41718.21,68,9,373.49,20,6.9,Beauty,Cash on Delivery,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0280,54,Female,West,42272.59,48,1,500.0,3,1.8,Books,Debit Card,Return process is complicated and takes too long to get a refund.
+CID_0435,67,Male,East,51776.08,74,8,500.0,16,11.6,Books,Credit Card,Very user-friendly website. Easy to navigate and find products I want.
+CID_0431,54,Male,West,51132.57,60,3,500.0,13,12.2,Books,Credit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0338,51,Female,West,56103.46,32,3,500.0,6,4.7,Sports,Credit Card,Out of stock on popular items too often. Need better inventory planning.
+CID_0237,25,Male,North,34977.87,26,1,500.0,1,2.5,Beauty,Digital Wallet,Misleading product descriptions on the website. Items look different in person.
+CID_0208,28,Female,South,29621.97,11,1,500.0,1,2.9,Home & Kitchen,Credit Card,Loyalty points expire too quickly. The rewards program needs to be better.
+CID_0213,31,Male,West,59366.35,57,4,500.0,7,4.3,Home & Kitchen,Credit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0296,35,Male,South,54937.96,55,5,500.0,13,6.4,Sports,Credit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0458,59,Female,East,60448.59,51,1,500.0,1,2.7,Beauty,Digital Wallet,Love shopping here! Always find what I need at reasonable prices.
+CID_0252,31,Female,East,38657.43,22,1,500.0,1,4.6,Sports,Debit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0489,54,Female,East,50825.78,62,4,500.0,12,8.0,Books,Digital Wallet,Account security concerns after receiving suspicious emails from the platform.
+CID_0487,56,Female,North,54567.15,53,6,500.0,17,7.4,Electronics,Digital Wallet,The packaging was damaged and the product inside was broken upon arrival.
+CID_0304,44,Female,North,44455.24,38,2,500.0,2,0.6,Sports,Debit Card,Customer service is available but response times could be improved significantly.
+CID_0351,51,Male,West,64337.36,52,3,500.0,8,13.1,Sports,Debit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0270,32,Female,West,43021.77,78,10,360.32,27,4.2,Home & Kitchen,Credit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0202,36,Female,East,47680.29,40,5,500.0,16,1.5,Fashion,Cash on Delivery,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0162,29,Female,North,28991.8,51,10,226.38,25,3.7,Beauty,Credit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0044,21,Female,South,37943.87,25,4,500.0,10,0.9,Fashion,Credit Card,Return process is complicated and takes too long to get a refund.
+CID_0218,34,Female,East,48459.01,40,4,500.0,12,1.6,Electronics,Digital Wallet,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0402,65,Male,West,68111.15,39,6,500.0,10,7.1,Home & Kitchen,Credit Card,Delivery time is acceptable but could be faster compared to competitors.
+CID_0191,36,Female,South,45232.7,72,7,500.0,19,1.1,Fashion,Cash on Delivery,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0310,49,Female,North,52295.17,42,5,500.0,10,11.6,Sports,Credit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0260,32,Male,South,42086.21,62,7,500.0,25,0.6,Home & Kitchen,Debit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0106,27,Male,West,40453.35,76,9,367.64,18,3.6,Sports,Debit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0054,23,Male,West,39343.7,20,2,500.0,2,1.0,Electronics,Debit Card,Promotional codes never seem to work properly. Very disappointing marketing tactics.
+CID_0390,39,Female,West,49099.36,50,6,500.0,16,3.9,Sports,Debit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0002,18,Female,North,36483.26,41,1,500.0,9,0.1,Fashion,Credit Card,Customer service is available but response times could be improved significantly.
+CID_0442,65,Male,West,58782.54,51,8,500.0,20,3.2,Fashion,Digital Wallet,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0483,50,Male,North,40746.05,61,4,500.0,9,4.9,Home & Kitchen,Credit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0050,18,Male,South,40766.76,77,11,342.07,28,0.1,Fashion,Debit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0420,45,Female,South,54324.34,61,4,500.0,3,1.4,Books,Digital Wallet,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0081,25,Female,East,40389.8,47,4,500.0,8,3.1,Sports,Digital Wallet,Great service and products. Very satisfied with my experience overall.
+CID_0206,28,Female,South,45310.23,38,3,500.0,9,2.5,Home & Kitchen,Debit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0035,21,Male,North,31544.01,21,2,500.0,7,0.5,Sports,Credit Card,Customer service was unhelpful and rude when I called about my order.
+CID_0264,27,Female,West,20869.9,58,5,336.13,13,1.1,Electronics,Debit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0428,67,Male,South,68097.21,31,2,500.0,3,14.6,Electronics,Cash on Delivery,Return process is complicated and takes too long to get a refund.
+CID_0367,41,Female,South,44860.55,64,4,500.0,10,0.1,Books,Debit Card,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0092,24,Female,East,39401.71,18,2,500.0,4,2.3,Fashion,Debit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0340,38,Male,South,40619.18,52,5,500.0,13,8.3,Books,Credit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0474,67,Female,North,59052.33,35,4,500.0,7,5.8,Electronics,Cash on Delivery,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0053,20,Male,North,26354.47,36,2,500.0,7,1.0,Sports,Credit Card,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0346,52,Female,South,45199.16,59,6,500.0,17,11.2,Beauty,Credit Card,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0265,27,Female,West,51493.97,67,6,500.0,13,1.6,Fashion,Cash on Delivery,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0242,39,Female,South,39777.11,14,1,500.0,5,3.5,Books,Debit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0014,29,Female,West,24488.79,23,1,500.0,1,2.2,Beauty,Credit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0316,47,Female,East,53931.47,63,8,500.0,15,13.1,Sports,Credit Card,Very user-friendly website. Easy to navigate and find products I want.
+CID_0089,29,Female,South,56031.83,51,7,500.0,16,5.2,Electronics,Credit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0388,37,Male,West,32335.39,47,3,500.0,6,2.5,Home & Kitchen,Debit Card,The return policy is fair and hassle-free. Builds trust as a customer.
+CID_0274,25,Male,East,43653.44,63,4,500.0,10,1.1,Fashion,Debit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0167,43,Male,North,54972.7,59,7,500.0,20,7.6,Home & Kitchen,Digital Wallet,Consistently impressed with the product range and quality available here.
+CID_0329,49,Female,West,46835.89,44,4,500.0,7,12.7,Beauty,Debit Card,Prices are competitive and the quality never disappoints. Great value overall.
+CID_0493,68,Male,South,57247.6,36,1,500.0,1,12.9,Electronics,Cash on Delivery,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0135,43,Male,West,39576.95,54,6,500.0,7,6.5,Beauty,Debit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0307,53,Female,East,51560.92,74,8,500.0,24,3.9,Electronics,Digital Wallet,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0481,45,Male,East,39012.76,50,7,496.95,20,10.0,Home & Kitchen,Debit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0320,41,Male,East,36023.94,14,1,500.0,5,10.2,Fashion,Debit Card,Prices have increased significantly without any improvement in quality or service.
+CID_0244,40,Female,North,34267.42,23,5,500.0,14,1.8,Sports,Credit Card,Received wrong items twice this month. Inventory management needs improvement.
+CID_0055,29,Male,North,30319.09,10,1,500.0,1,4.8,Home & Kitchen,Debit Card,Shipping costs are too high for the product quality being offered.
+CID_0364,49,Male,South,37396.7,33,1,500.0,2,6.3,Fashion,Digital Wallet,Account security concerns after receiving suspicious emails from the platform.
+CID_0051,20,Male,North,39473.13,22,3,500.0,11,0.9,Home & Kitchen,Credit Card,Return process is complicated and takes too long to get a refund.
+CID_0457,57,Female,West,54275.01,78,4,500.0,11,0.2,Sports,Debit Card,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0175,42,Male,East,61411.92,66,10,500.0,25,8.9,Home & Kitchen,Debit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0446,49,Female,North,54682.99,73,6,500.0,22,13.8,Fashion,Cash on Delivery,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0190,25,Male,East,58619.19,69,4,500.0,12,2.4,Electronics,Credit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0497,65,Male,East,58525.86,70,7,500.0,16,1.4,Electronics,Debit Card,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0188,37,Female,East,47479.52,79,7,500.0,16,0.6,Books,Debit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0170,26,Female,South,55557.97,35,5,500.0,13,2.0,Sports,Credit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0059,23,Male,West,40282.25,35,3,500.0,6,2.0,Fashion,Debit Card,Prices are fair for the quality provided. Standard market rates overall.
+CID_0049,22,Female,West,55630.17,62,6,500.0,17,0.3,Home & Kitchen,Credit Card,The return policy is standard. Nothing exceptional but gets the job done.
+CID_0345,52,Male,South,54658.94,59,6,500.0,18,7.7,Sports,Digital Wallet,Overall a satisfactory experience but there is room for improvement everywhere.
+CID_0236,38,Female,South,53476.81,46,7,500.0,16,1.7,Electronics,Digital Wallet,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0253,25,Male,South,43466.96,56,7,498.83,16,2.7,Beauty,Digital Wallet,The loyalty program offers great rewards. Appreciate the customer appreciation efforts.
+CID_0022,28,Male,North,39690.74,42,8,398.27,18,1.4,Electronics,Debit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0314,39,Male,North,43449.41,63,6,500.0,17,10.3,Electronics,Credit Card,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0460,55,Male,West,44594.43,64,4,500.0,9,13.3,Fashion,Debit Card,Love the personalized recommendations. They always suggest products I actually want.
+CID_0161,41,Male,North,46057.33,57,6,500.0,13,6.5,Electronics,Credit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0277,35,Male,South,45795.17,49,7,500.0,21,1.6,Fashion,Digital Wallet,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0444,64,Male,West,62263.3,57,9,500.0,22,0.7,Electronics,Digital Wallet,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0192,27,Male,South,44034.99,61,6,500.0,16,4.3,Electronics,Digital Wallet,The website is functional but the design could use some modernization.
+CID_0386,41,Male,North,53640.02,79,6,500.0,12,10.2,Beauty,Debit Card,Excellent customer support team. They resolved my issue quickly and professionally.
+CID_0294,36,Male,South,37964.37,22,1,500.0,1,6.6,Electronics,Debit Card,The app is buggy and slow. Needs serious improvements for better experience.
+CID_0414,50,Female,West,36222.22,27,1,500.0,1,10.1,Home & Kitchen,Debit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0344,38,Female,West,39481.72,13,1,500.0,5,6.5,Books,Credit Card,The website crashes frequently during checkout. Lost my cart items twice.
+CID_0258,41,Female,South,25234.13,13,1,500.0,1,9.1,Home & Kitchen,Cash on Delivery,Customer service was unhelpful and rude when I called about my order.
+CID_0309,51,Female,East,55610.7,54,6,500.0,16,10.2,Home & Kitchen,Cash on Delivery,Packaging is adequate but not particularly impressive or eco-friendly yet.
+CID_0150,33,Female,East,16053.1,54,2,500.0,7,2.6,Electronics,Debit Card,Prices are fair for the quality provided. Standard market rates overall.
+CID_0131,33,Male,East,47215.4,79,8,500.0,19,5.7,Fashion,Debit Card,The mobile app works smoothly. Makes shopping convenient from anywhere anytime.
+CID_0152,44,Male,South,47288.54,30,3,500.0,6,6.1,Electronics,Debit Card,Account security concerns after receiving suspicious emails from the platform.
+CID_0360,44,Female,North,54363.59,33,3,500.0,5,11.5,Home & Kitchen,Digital Wallet,Received wrong items twice this month. Inventory management needs improvement.
+CID_0100,25,Female,East,22105.35,12,1,500.0,6,0.3,Home & Kitchen,Credit Card,The packaging was damaged and the product inside was broken upon arrival.
+CID_0373,54,Male,West,43918.51,35,3,500.0,6,8.5,Sports,Credit Card,Love shopping here! Always find what I need at reasonable prices.
+CID_0088,24,Female,North,48920.6,78,9,477.93,23,1.1,Home & Kitchen,Digital Wallet,Consistently impressed with the product range and quality available here.
+CID_0459,55,Female,East,40449.69,65,5,500.0,14,6.7,Sports,Debit Card,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0331,52,Male,North,59178.6,36,4,500.0,10,0.6,Electronics,Debit Card,Product quality has declined recently. Not happy with my last few purchases.
+CID_0215,27,Female,West,63760.9,71,3,500.0,10,0.2,Sports,Credit Card,The quality of products is consistently good. Highly recommend this store.
+CID_0467,67,Female,North,58256.87,56,4,500.0,11,1.3,Electronics,Digital Wallet,Prices are fair for the quality provided. Standard market rates overall.
+CID_0122,29,Female,East,38845.86,42,1,500.0,1,0.5,Electronics,Cash on Delivery,Products are okay but nothing special. Meet basic expectations adequately.
+CID_0500,63,Male,North,59036.3,68,5,500.0,16,1.4,Beauty,Cash on Delivery,Fast delivery and well-packaged items. Will continue to shop here regularly.
+CID_0021,24,Male,East,34970.4,20,3,500.0,9,2.9,Beauty,Cash on Delivery,Shipping costs are too high for the product quality being offered.
+CID_0189,27,Female,East,56652.38,77,6,500.0,13,3.5,Fashion,Digital Wallet,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0072,21,Male,East,38067.07,38,5,500.0,13,1.3,Electronics,Cash on Delivery,Products always arrive in perfect condition. Packaging is secure and neat.
+CID_0107,26,Female,East,38437.78,39,4,500.0,12,3.9,Books,Cash on Delivery,Amazing deals and discounts. Best online shopping experience I have had.
+CID_0271,41,Male,West,36299.06,40,4,500.0,5,2.4,Electronics,Credit Card,Delivery was delayed by two weeks. Very frustrating experience overall.
+CID_0349,42,Female,South,45965.44,41,2,500.0,3,1.3,Fashion,Digital Wallet,Wonderful shopping experience every time. Staff is helpful and knowledgeable.
+CID_0436,69,Male,North,58011.19,79,10,500.0,31,10.9,Home & Kitchen,Digital Wallet,Very user-friendly website. Easy to navigate and find products I want.
+CID_0103,27,Male,South,45969.83,68,4,500.0,7,0.2,Electronics,Credit Card,The quality of products is consistently good. Highly recommend this store.
